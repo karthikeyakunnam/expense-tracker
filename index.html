@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <h1>Expense Tracker</h1>
+            <button id="themeToggle" class="theme-toggle">🌙 Dark Mode</button>
+        </div>
+    <div class="category-selector">
+        <label for="category">Select Category:</label>
+        <select id="category">
+            <option value="">-- Choose a Category --</option>
+            <option value="Food & Beverages">Food & Beverages</option>
+            <option value="Groceries">Groceries</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Transport">Transport</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Utensils">Utensils</option>
+            <option value="Health & Fitness">Health & Fitness</option>
+            <option value="Home Needs">Home Needs</option>
+        </select>
+    </div>
+    </header>
+    <div class="input-section">
+        <input type="number" id="amount" placeholder="Enter amount">
+        <input type="date" id="date">
+        <button id="addBtn">Add Expense</button>
+    </div>
+
+    <div class="main-container">
+        <div class="main-content">
+            <div class="results">
+                <div class="total-section">
+                    <h2>Total All Time: ₹<span id="total">0</span></h2>
+                </div>
+                
+                <div class="time-based-expenses">
+                    <div class="time-box daily-box">
+                        <h3>Today's Expenses</h3>
+                        <p>₹<span id="dailyExpense">0</span></p>
+                    </div>
+                    <div class="time-box weekly-box">
+                        <h3>This Week</h3>
+                        <p>₹<span id="weeklyExpense">0</span></p>
+                    </div>
+                    <div class="time-box monthly-box">
+                        <h3>This Month</h3>
+                        <p>₹<span id="monthlyExpense">0</span></p>
+                    </div>
+                    <div class="time-box yearly-box">
+                        <h3>This Year</h3>
+                        <p>₹<span id="yearlyExpense">0</span></p>
+                    </div>
+                </div>
+                
+                <div class="category-section">
+                    <h3>Expenses by Category:</h3>
+                    <div id="categoryBreakdown"></div>
+                </div>
+
+                <div class="expenses-list-section">
+                    <h3>All Expenses:</h3>
+                    <ul id="list"></ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="calendar-section">
+                <div class="calendar-header">
+                    <button id="prevMonth" class="month-nav">←</button>
+                    <h3 id="monthYear"></h3>
+                    <button id="nextMonth" class="month-nav">→</button>
+                </div>
+                <div class="calendar-weekdays">
+                    <div class="weekday">S</div>
+                    <div class="weekday">M</div>
+                    <div class="weekday">T</div>
+                    <div class="weekday">W</div>
+                    <div class="weekday">T</div>
+                    <div class="weekday">F</div>
+                    <div class="weekday">S</div>
+                </div>
+                <div class="calendar-grid" id="calendarGrid"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
